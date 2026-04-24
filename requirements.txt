@@ -11,7 +11,7 @@ h5py==3.13.0
 
 # Image processing
 opencv-python-headless==4.11.0.86
-pillow==11.2.1
+pillow==12.2.0
 
 # Numerical computing
 numpy==2.1.3
